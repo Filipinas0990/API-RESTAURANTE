@@ -11,3 +11,5 @@ class productController {
 
     }
 }
+
+export {AppError}
